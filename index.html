@@ -263,6 +263,55 @@ footer .big span{display:block;font:500 12px/1 var(--body);letter-spacing:.4em;t
 @media (max-width:1020px){.pay{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.pay{grid-template-columns:1fr}.mark .by{display:none}}
 
+/* app-style navigation: home shows a menu, each tile opens its own page */
+body[data-view] .view{display:none}
+body[data-view] .view.on{display:block;animation:viewIn .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes viewIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+body[data-view]:not([data-view="home"]) :is(.hero,.marquee,.launch){display:none}
+.view.on{padding-top:clamp(22px,4vw,48px)}
+.backbar{padding-bottom:6px}
+.backbar.end{padding-top:34px;padding-bottom:0}
+.back{display:inline-flex;align-items:center;gap:.6em;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:var(--glass);font:500 12px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--paper);margin-bottom:22px;transition:border-color .2s,color .2s}
+.back:hover{border-color:var(--peony);color:var(--peony)}
+.backbar.end .back{margin-bottom:0}
+.launch{padding-block:clamp(44px,6vw,72px) clamp(56px,8vw,100px)}
+.launch h2{font-size:clamp(1.9rem,4.4vw,3rem);margin:16px 0 26px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tile{position:relative;display:flex;flex-direction:column;gap:8px;min-height:158px;padding:20px 20px 18px;border:1px solid var(--line);border-radius:22px;background:var(--glass);text-decoration:none;transition:transform .3s,border-color .3s,background .3s;-webkit-tap-highlight-color:transparent}
+.tile svg{width:32px;height:32px;fill:none;stroke:var(--peony);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;margin-bottom:auto}
+.tile b{font:400 1.45rem/1.08 var(--display)}
+.tile span{font-size:14px;line-height:1.35;color:var(--paper-dim)}
+.tile .go{position:absolute;top:18px;right:20px;font-style:normal;color:var(--peony);transition:transform .3s}
+.tile:hover,.tile:active{border-color:var(--peony);background:rgba(234,166,187,.09);transform:translateY(-3px)}
+.tile:hover .go{transform:translateX(4px)}
+.tile.accent{background:var(--peony);border-color:var(--peony);color:var(--ink)}
+.tile.accent svg{stroke:var(--ink)}
+.tile.accent span{color:rgba(20,14,19,.78)}
+.tile.accent .go{color:var(--ink)}
+.tile.accent:hover{background:var(--paper);border-color:var(--paper)}
+.nav a.cur{color:var(--peony)}
+.nav .home{display:none}
+.nav a{white-space:nowrap}
+@media (max-width:1240px){.nav{gap:20px}.nav a{letter-spacing:.14em;font-size:11px}}
+@media (max-width:900px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:820px){
+  .nav.open{position:absolute;top:64px;left:0;right:0;height:calc(100vh - 65px);height:calc(100dvh - 65px);overflow-y:auto;padding:4px var(--gutter) 130px;background:var(--ink);border-bottom:0}
+  .nav.open a{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);font:400 1.8rem/1 var(--display);letter-spacing:0;text-transform:none;color:var(--paper)}
+  .nav.open a::after{content:"→";font:400 1rem var(--body);color:var(--peony)}
+  .nav.open a.cur{color:var(--peony)}
+  .nav.open .home{display:flex}
+  .hero{padding-block:18px 30px}
+  .photo{max-width:min(200px,52vw);margin-bottom:-24px}
+  .hero h1{margin-block:14px 16px;font-size:clamp(2.6rem,13vw,3.4rem)}
+  .hero .lede,.hero .cta-row{display:none}
+  .hero .open-pill{margin-top:0}
+  .marquee{display:none}
+  .launch{padding-top:30px}
+  .launch{padding-bottom:110px}
+}
+@media (max-width:420px){.tile{min-height:140px;padding:16px 14px 14px}.tile b{font-size:1.25rem}.tile span{font-size:13px}.tile .go{top:14px;right:14px}}
+.top .btn{white-space:nowrap}
+
 </style>
 </head>
 <body>
@@ -270,13 +319,15 @@ footer .big span{display:block;font:500 12px/1 var(--body);letter-spacing:.4em;t
   <div class="wrap">
     <a class="mark" href="#top" aria-label="Private Beauty by Pilar, home"><b>Private</b> Beauty<span class="by">by Pilar</span></a>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="#look">Look studio</a>
-      <a href="#find">Find your service</a>
-      <a href="#menu">Menu</a>
-      <a href="#pay">Payments</a>
-      <a href="#club">Clubs</a>
-      <a href="#visit">Visit</a>
-    </nav>
+<a href="#top" class="home" data-r="home">Home</a>
+<a href="#look" data-r="look">Look studio</a>
+<a href="#find" data-r="find">Find your service</a>
+<a href="#menu" data-r="menu">Services</a>
+<a href="#pay" data-r="pay">Payments</a>
+<a href="#club" data-r="club">Clubs</a>
+<a href="#words" data-r="words">Reviews</a>
+<a href="#visit" data-r="visit">Visit</a>
+</nav>
     <div class="top-r">
       <a class="btn small" href="https://privatebeauty.glossgenius.com/services" target="_blank" rel="noopener">Book now</a>
       <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i><i></i></button>
@@ -304,7 +355,17 @@ footer .big span{display:block;font:500 12px/1 var(--body);letter-spacing:.4em;t
 
   <div class="marquee" aria-hidden="true"><div class="track" id="mq"></div></div>
 
-  <section id="look" aria-labelledby="lookH">
+  <section id="launch" class="launch" aria-labelledby="launchH"><div class="wrap"><p class="eyebrow">Explore</p><h2 id="launchH">What would you <em>like to do?</em></h2><div class="tiles">
+<a class="tile" href="#look"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6M8 7c1-3 7-4 9 0"/></svg><b>Look studio</b><span>Try a style on, change the shade</span><i class="go" aria-hidden="true">→</i></a>
+<a class="tile" href="#find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.6 2.6 0 1 1 3.6 2.4c-.8.4-1.1.9-1.1 1.8M12 17h.01"/></svg><b>Find your service</b><span>3 quick questions</span><i class="go" aria-hidden="true">→</i></a>
+<a class="tile" href="#menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h12M7 10h12M7 16h12M3.5 4h.01M3.5 10h.01M3.5 16h.01M7 21h6"/></svg><b>Services and prices</b><span>12 services, build your visit</span><i class="go" aria-hidden="true">→</i></a>
+<a class="tile" href="#pay"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg><b>Payments</b><span>Deposit, pay later, memberships</span><i class="go" aria-hidden="true">→</i></a>
+<a class="tile" href="#club"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg><b>Clubs</b><span>Monthly, from $115</span><i class="go" aria-hidden="true">→</i></a>
+<a class="tile" href="#words"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></svg><b>Reviews</b><span>Five stars, twice</span><i class="go" aria-hidden="true">→</i></a>
+<a class="tile" href="#visit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><b>Visit and hours</b><span>Meyerland, open late</span><i class="go" aria-hidden="true">→</i></a>
+<a class="tile accent" href="https://privatebeauty.glossgenius.com/services" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><b>Book now</b><span>Opens the online scheduler</span><i class="go" aria-hidden="true">↗</i></a>
+</div></div></section>
+<section id="look" class="view" aria-labelledby="lookH">
     <div class="wrap">
       <div class="head">
         <p class="eyebrow">Look studio</p>
@@ -326,7 +387,7 @@ footer .big span{display:block;font:500 12px/1 var(--body);letter-spacing:.4em;t
     </div>
   </section>
 
-  <section id="find" class="quiz-sec" aria-labelledby="findH">
+  <section id="find" class="quiz-sec view" aria-labelledby="findH">
     <div class="wrap quiz">
       <div class="head" style="margin:0">
         <p class="eyebrow">Find your service</p>
@@ -337,10 +398,10 @@ footer .big span{display:block;font:500 12px/1 var(--body);letter-spacing:.4em;t
     </div>
   </section>
 
-  <section id="menu" aria-labelledby="menuH">
+  <section id="menu" class="view" aria-labelledby="menuH">
     <div class="wrap">
       <div class="head">
-        <p class="eyebrow">Menu</p>
+        <p class="eyebrow">Services</p>
         <h2 id="menuH">Build your <em>visit.</em></h2>
         <p class="lede">Tap the plus on anything you want. The total and time update as you go. Prices marked with a plus depend on your hair and are confirmed at the appointment.</p>
       </div>
@@ -364,7 +425,7 @@ footer .big span{display:block;font:500 12px/1 var(--body);letter-spacing:.4em;t
     </div>
   </section>
 
-  <section id="pay" class="veil" aria-labelledby="payH">
+  <section id="pay" class="veil view" aria-labelledby="payH">
     <div class="wrap">
       <div class="head">
         <p class="eyebrow">Payments</p>
@@ -381,7 +442,7 @@ footer .big span{display:block;font:500 12px/1 var(--body);letter-spacing:.4em;t
     </div>
   </section>
 
-  <section id="club" class="club-sec" aria-labelledby="clubH">
+  <section id="club" class="club-sec view" aria-labelledby="clubH">
     <div class="wrap">
       <div class="head">
         <p class="eyebrow">Clubs</p>
@@ -393,7 +454,7 @@ footer .big span{display:block;font:500 12px/1 var(--body);letter-spacing:.4em;t
     </div>
   </section>
 
-  <section id="words" aria-labelledby="wordsH">
+  <section id="words" class="view" aria-labelledby="wordsH">
     <div class="wrap rev">
       <div>
         <p class="eyebrow">Kind words</p>
@@ -409,7 +470,7 @@ footer .big span{display:block;font:500 12px/1 var(--body);letter-spacing:.4em;t
     </div>
   </section>
 
-  <section id="visit" class="veil" aria-labelledby="visitH" style="border-top:1px solid var(--line)">
+  <section id="visit" class="veil view" aria-labelledby="visitH" style="border-top:1px solid var(--line)">
     <div class="wrap where">
       <div>
         <p class="eyebrow">Visit</p>
@@ -600,7 +661,7 @@ function renderVisit(){
   var on=!!visit[r.dataset.id];r.classList.toggle('sel',on);r.querySelector('.add').setAttribute('aria-pressed',on);
  });
 }
-function goMenu(){var m=$('#menu');if(m)m.scrollIntoView({behavior:reduce?'auto':'smooth'})}
+function goMenu(){location.hash='menu'}
 
 /* ---------- menu builder ---------- */
 (function(){
@@ -770,6 +831,29 @@ function portrait(o){
  var b=$('#burger'),n=$('#nav');
  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
  n.addEventListener('click',function(e){if(e.target.closest('a')){n.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+})();
+(function(){
+var ids=['look','find','menu','pay','club','words','visit'];
+var TT={look:'Look studio',find:'Find your service',menu:'Services and prices',pay:'Payments',club:'Clubs',words:'Reviews',visit:'Visit and hours'};
+var base=document.title,nav=$('#nav'),bur=$('#burger');
+ids.forEach(function(id){
+var s=document.getElementById(id);if(!s)return;
+var top=document.createElement('div');top.className='wrap backbar';top.innerHTML='<a class="back" href="#top">\u2190 Home</a>';
+var end=document.createElement('div');end.className='wrap backbar end';end.innerHTML='<a class="back" href="#top">\u2190 Back to the menu</a>';
+s.insertBefore(top,s.firstChild);s.appendChild(end);
+});
+function route(){
+var h=(location.hash||'').replace('#',''),v=ids.indexOf(h)>-1?h:'home';
+document.body.setAttribute('data-view',v);
+ids.forEach(function(id){var s=document.getElementById(id);if(s)s.classList.toggle('on',id===v)});
+document.title=v==='home'?base:TT[v]+' | Private Beauty by Pilar';
+Array.prototype.forEach.call(nav.querySelectorAll('a'),function(a){var on=a.dataset.r===v;a.classList.toggle('cur',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+nav.classList.remove('open');bur.setAttribute('aria-expanded','false');
+window.scrollTo({top:0,left:0,behavior:'auto'});
+if(v==='home')setTimeout(function(){window.dispatchEvent(new Event('resize'))},40);
+}
+window.addEventListener('hashchange',route);
+route();
 })();
 renderVisit();
 })();

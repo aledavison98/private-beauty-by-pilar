@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Private Beauty by Pilar | Hair Salon in Houston, TX</title>
+<meta name="description" content="Private Beauty by Pilar, a hair salon in Meyerland, Houston. Try a look, find your service, build your visit and book online.">
+<meta name="theme-color" content="#140e13">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* Layout concept: dark editorial magazine. One big moving peony in the hero, quiet type everywhere else. */
+:root{
+  --ink:#140e13; --ink-2:#1c1319; --ink-3:#271a24;
+  --paper:#f7ede9; --paper-dim:#cdb9bd; --paper-mute:#9c8790;
+  --peony:#eaa6bb; --peony-deep:#c9557d; --rouge:#a8305a;
+  --line:rgba(247,237,233,.14); --glass:rgba(247,237,233,.05);
+  --display:"Bodoni Moda","Didot","Bodoni 72","Playfair Display",Georgia,serif;
+  --body:"Jost","Avenir Next","Helvetica Neue",Arial,sans-serif;
+  --gutter:max(18px,env(safe-area-inset-left,0px));
+  --photo:url("https://static.glossgenius.com/public/stockimage/0ee34f3c5dd04c2b150192222697c8ebb1ebdb3f/image/e9904adf2759c9edee71aa2e8ab754a6.png");
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--ink);color:var(--paper);font:300 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--peony);outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.eyebrow{font:500 12px/1 var(--body);letter-spacing:.28em;text-transform:uppercase;color:var(--peony)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.04;text-wrap:balance}
+h2{font-size:clamp(2.2rem,5.4vw,4rem);letter-spacing:-.01em}
+h2 em,h1 em{font-style:italic;color:var(--peony)}
+.lede{color:var(--paper-dim);max-width:52ch;font-size:1.05rem}
+.btn{display:inline-flex;align-items:center;gap:.6em;border:1px solid var(--peony);background:var(--peony);color:var(--ink);padding:.95em 1.7em;border-radius:999px;font:500 13px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-2px);background:var(--paper);border-color:var(--paper)}
+.btn.ghost{background:transparent;color:var(--paper);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--peony);color:var(--peony);background:transparent}
+.btn.small{padding:.75em 1.2em;font-size:11px}
+section{padding-block:clamp(64px,10vw,128px)}
+
+/* header */
+.top{position:sticky;top:0;z-index:30;background:rgba(20,14,19,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.mark{font:italic 400 1.5rem/1 var(--display);text-decoration:none;white-space:nowrap}
+.mark b{font-style:normal;font-weight:500;letter-spacing:.02em}
+.nav{display:flex;gap:30px}
+.nav a{font:400 12px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--paper-dim);transition:color .2s}
+.nav a:hover{color:var(--peony)}
+.top-r{display:flex;align-items:center;gap:10px}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:transparent;border-radius:50%;position:relative}
+.burger i{position:absolute;left:13px;right:13px;height:1px;background:var(--paper);transition:.25s}
+.burger i:nth-child(1){top:18px}.burger i:nth-child(2){top:25px}
+.burger[aria-expanded=true] i:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger[aria-expanded=true] i:nth-child(2){top:21px;transform:rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding-block:clamp(40px,7vw,96px) clamp(48px,8vw,100px)}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:80vmax;height:80vmax;background:radial-gradient(closest-side,rgba(201,85,125,.28),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(3rem,8.4vw,7.2rem);letter-spacing:-.025em;margin-block:22px 26px}
+.hero h1 .l2{display:block;padding-left:.9em}
+.hero .lede{margin-bottom:34px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.open-pill{display:inline-flex;align-items:center;gap:10px;margin-top:34px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;font-size:13px;letter-spacing:.06em;color:var(--paper-dim);background:var(--glass)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--paper-mute)}
+.dot.on{background:#8fd9a8;box-shadow:0 0 0 4px rgba(143,217,168,.18)}
+.peony-wrap{position:relative;aspect-ratio:1;width:100%;max-width:560px;margin-inline:auto}
+.peony-wrap svg{width:100%;height:100%;overflow:visible;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.peony-wrap .ring{transform-origin:0 0;animation:spin 140s linear infinite}
+.peony-wrap .ring:nth-child(even){animation-direction:reverse;animation-duration:110s}
+@keyframes spin{to{transform:rotate(360deg)}}
+#petals{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero-in{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.hero-in.d2{animation-delay:.12s}.hero-in.d3{animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding-block:16px;background:var(--ink-2)}
+.marquee .track{display:flex;gap:48px;width:max-content;animation:mq 46s linear infinite}
+.marquee span{font:italic 400 1.5rem/1 var(--display);color:var(--paper-dim);white-space:nowrap}
+.marquee span::after{content:"✦";font-style:normal;margin-left:48px;color:var(--peony-deep);font-size:.8em}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* look studio */
+.head{display:grid;gap:18px;margin-bottom:clamp(28px,5vw,56px)}
+.studio{display:grid;grid-template-columns:200px minmax(0,380px) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+.styles{display:flex;flex-direction:column;gap:8px}
+.chip{display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;border:1px solid var(--line);background:transparent;border-radius:14px;padding:14px 16px;font:400 15px/1.2 var(--body);transition:.25s}
+.chip small{font-size:11px;color:var(--paper-mute);letter-spacing:.1em}
+.chip:hover{border-color:var(--peony)}
+.chip[aria-pressed=true]{background:var(--peony);border-color:var(--peony);color:var(--ink)}
+.chip[aria-pressed=true] small{color:rgba(20,14,19,.7)}
+.stage{position:relative;border-radius:200px 200px 22px 22px;overflow:hidden;aspect-ratio:320/420;background:radial-gradient(120% 80% at 50% 10%,#f4cfd9 0%,#d98aa6 55%,#7a2a4a 100%)}
+.stage svg{display:block;width:100%;height:100%}
+.stage .tag{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(20,14,19,.72);backdrop-filter:blur(8px);padding:7px 14px;border-radius:999px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap}
+.ctl{margin-top:16px;display:grid;gap:12px}
+.ctl-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.ctl-row label.t{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--paper-mute);min-width:56px}
+.sw{width:30px;height:30px;border-radius:50%;border:2px solid transparent;padding:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);transition:transform .2s}
+.sw:hover{transform:scale(1.12)}
+.sw[aria-pressed=true]{border-color:var(--paper);box-shadow:0 0 0 2px var(--ink),0 0 0 3px var(--peony)}
+.toggle{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 14px 8px 8px;font-size:13px}
+.toggle i{width:34px;height:20px;border-radius:999px;background:var(--ink-3);position:relative;transition:.25s}
+.toggle i::after{content:"";position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:var(--paper-dim);transition:.25s}
+.toggle[aria-pressed=true] i{background:var(--peony-deep)}
+.toggle[aria-pressed=true] i::after{left:17px;background:var(--paper)}
+.info{border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,34px);background:linear-gradient(160deg,var(--ink-2),var(--ink))}
+.info h3{font-size:clamp(2rem,4vw,3rem);margin-block:10px 8px}
+.info h3 em{color:var(--peony)}
+.info p{color:var(--paper-dim)}
+.facts{display:grid;gap:0;margin-block:20px;border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts dt{color:var(--paper-mute);font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding-top:3px}
+.facts dd{margin:0;text-align:right}
+.info .cta-row{margin-top:8px}
+
+/* quiz */
+.quiz-sec{background:var(--ink-2);border-block:1px solid var(--line)}
+.quiz{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,80px);align-items:start}
+.q-card{border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3.4vw,40px);background:var(--ink);min-height:380px;display:flex;flex-direction:column;gap:22px}
+.q-prog{display:flex;gap:6px}
+.q-prog i{height:3px;flex:1;border-radius:2px;background:var(--ink-3);transition:.3s}
+.q-prog i.on{background:var(--peony)}
+.q-card h3{font-size:clamp(1.7rem,3.4vw,2.4rem)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{text-align:left;border:1px solid var(--line);background:transparent;border-radius:14px;padding:16px;font-size:15px;line-height:1.25;transition:.2s}
+.opt small{display:block;color:var(--paper-mute);font-size:12px;margin-top:4px}
+.opt:hover{border-color:var(--peony);transform:translateY(-2px)}
+.result .price{font:italic 400 2.6rem/1 var(--display);color:var(--peony);margin-block:6px 4px}
+.result .also{margin-top:6px;padding-top:16px;border-top:1px solid var(--line);color:var(--paper-dim);font-size:15px}
+.link{background:none;border:0;padding:0;color:var(--paper-mute);text-decoration:underline;text-underline-offset:4px;font-size:13px;align-self:flex-start}
+
+/* menu builder */
+.menu{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(24px,4vw,64px);align-items:start}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tab{border:1px solid var(--line);background:transparent;border-radius:999px;padding:9px 18px;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.tab[aria-pressed=true]{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.rows{list-style:none;padding:0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 22px;padding:22px 0;border-bottom:1px solid var(--line);align-items:center}
+.row h4{font:400 clamp(1.3rem,2.4vw,1.7rem)/1.15 var(--display)}
+.row p{color:var(--paper-dim);font-size:15px;max-width:54ch;grid-column:1}
+.row .meta{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--paper-mute);grid-column:1}
+.row .right{grid-column:2;grid-row:1/4;display:flex;align-items:center;gap:18px}
+.row .pr{font:italic 400 1.7rem/1 var(--display);white-space:nowrap}
+.add{width:44px;height:44px;border-radius:50%;border:1px solid var(--peony);background:transparent;color:var(--peony);font-size:22px;line-height:1;transition:.25s;flex:none}
+.add:hover{background:var(--peony);color:var(--ink)}
+.row.sel .add{background:var(--peony);color:var(--ink);transform:rotate(45deg)}
+.row.sel h4{color:var(--peony)}
+.visit{position:sticky;top:84px;border:1px solid var(--line);border-radius:24px;padding:26px;background:linear-gradient(170deg,var(--ink-3),var(--ink-2))}
+.visit h3{font-size:1.9rem;margin-bottom:14px}
+.visit ul{list-style:none;padding:0;display:grid;gap:8px;min-height:44px;margin-bottom:16px}
+.visit li{display:flex;justify-content:space-between;gap:12px;font-size:15px}
+.visit li span:last-child{color:var(--paper-dim);white-space:nowrap}
+.visit .empty{color:var(--paper-mute);font-style:italic}
+.tot{display:grid;gap:10px;padding-block:16px;border-block:1px solid var(--line);margin-bottom:18px}
+.tot div{display:flex;justify-content:space-between;align-items:baseline}
+.tot dt{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--paper-mute)}
+.tot dd{margin:0;font:italic 400 1.5rem/1 var(--display)}
+.visit .btn{width:100%;justify-content:center}
+.visit small{display:block;margin-top:12px;color:var(--paper-mute);font-size:12px;line-height:1.5}
+
+/* club */
+.club-sec{background:linear-gradient(180deg,var(--ink),var(--ink-2))}
+.club{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{border:1px solid var(--line);border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:14px;background:var(--glass);transition:transform .3s,border-color .3s}
+.card:hover{transform:translateY(-6px);border-color:var(--peony)}
+.card .save{align-self:flex-start;font-size:11px;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--peony);color:var(--peony);border-radius:999px;padding:6px 12px}
+.card h3{font-size:2rem}
+.card .pm{font:italic 400 2.8rem/1 var(--display)}
+.card .pm small{font:300 14px var(--body);color:var(--paper-mute)}
+.card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;color:var(--paper-dim);font-size:15px;flex:1}
+.card li::before{content:"–";color:var(--peony);margin-right:10px}
+.note{margin-top:22px;color:var(--paper-mute);font-size:14px}
+
+/* reviews */
+.rev{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px);align-items:center}
+.stars{color:var(--peony);letter-spacing:.3em;font-size:18px}
+.quote{border-left:1px solid var(--peony-deep);padding-left:clamp(18px,3vw,36px)}
+.quote blockquote{font:italic 400 clamp(1.3rem,2.6vw,2rem)/1.3 var(--display);text-wrap:pretty}
+.quote cite{display:block;margin-top:20px;font:500 12px var(--body);letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--peony)}
+.q-nav{display:flex;gap:10px;margin-top:26px}
+.q-nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:transparent;font-size:18px}
+.q-nav button:hover{border-color:var(--peony);color:var(--peony)}
+
+/* visit */
+.where{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px)}
+.hours{border-top:1px solid var(--line);margin-top:20px}
+.hours div{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours div.today{color:var(--peony)}
+.hours .closed{color:var(--paper-mute)}
+.addr{font:italic 400 clamp(1.6rem,3vw,2.2rem)/1.2 var(--display);margin-block:16px 22px}
+.policy{border:1px solid var(--line);border-radius:18px;padding:20px 22px;color:var(--paper-dim);font-size:15px;margin-top:26px}
+.policy b{display:block;font:500 11px var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--peony);margin-bottom:8px}
+footer{border-top:1px solid var(--line);padding-block:48px calc(48px + 72px);color:var(--paper-mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:flex-start}
+footer .big{font:italic 400 clamp(2.4rem,7vw,5rem)/1 var(--display);color:var(--paper)}
+footer p{max-width:52ch}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;padding:10px max(14px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));background:rgba(20,14,19,.9);backdrop-filter:blur(12px);border-top:1px solid var(--line);gap:10px;align-items:center}
+.dock .btn{flex:1;justify-content:center}
+.dock .sum{font-size:13px;color:var(--paper-dim);line-height:1.3}
+
+@media (max-width:1020px){
+  .studio{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .styles{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}
+  .info{grid-column:1/-1}
+  .menu{grid-template-columns:1fr}
+  .visit{position:static}
+  .club{grid-template-columns:1fr}
+}
+@media (max-width:820px){
+  .nav{display:none}
+  .nav.open{display:flex;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--ink);border-bottom:1px solid var(--line);padding:6px var(--gutter) 18px}
+  .nav.open a{padding:16px 0;border-bottom:1px solid var(--line);font-size:13px}
+  .burger{display:block}
+  .hero .wrap,.quiz,.rev,.where{grid-template-columns:1fr}
+  .photo{max-width:440px;order:-1}
+  .hero h1 .l2{padding-left:.5em}
+  .dock{display:flex}
+  .top .btn{display:none}
+}
+@media (max-width:560px){
+  .studio{grid-template-columns:1fr}
+  .opts{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr}
+  .row .right{grid-column:1;grid-row:auto;justify-content:space-between;margin-top:8px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+/* logo lockup */
+.mark .by{font:500 9px/1 var(--body);letter-spacing:.34em;text-transform:uppercase;color:var(--peony);margin-left:12px;vertical-align:middle;font-style:normal}
+footer .big span{display:block;font:500 12px/1 var(--body);letter-spacing:.4em;text-transform:uppercase;color:var(--peony);margin-top:14px;font-style:normal}
+
+/* hero photo */
+.hero{isolation:isolate}
+.photo{position:relative;aspect-ratio:1;width:100%;max-width:660px;margin-inline:auto;--mx:50%;--my:50%;will-change:transform}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:lighten;-webkit-mask-image:radial-gradient(closest-side,#000 60%,transparent 100%);mask-image:radial-gradient(closest-side,#000 60%,transparent 100%);animation:breathe 20s ease-in-out infinite alternate;transition:transform .6s cubic-bezier(.2,.7,.2,1);opacity:0}
+.photo img.ready{opacity:1;transition:opacity 1.2s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+@keyframes breathe{from{scale:1}to{scale:1.045}}
+.lantern{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:0;transition:opacity .5s;background:radial-gradient(circle at var(--mx) var(--my),rgba(255,190,212,.38),rgba(255,190,212,0) 34%);-webkit-mask-image:radial-gradient(closest-side,#000 66%,transparent 100%);mask-image:radial-gradient(closest-side,#000 66%,transparent 100%)}
+.hero.lit .lantern{opacity:1}
+.photo.nophoto::after{content:"";position:absolute;inset:8%;border-radius:50%;background:radial-gradient(closest-side,rgba(201,85,125,.45),transparent 75%)}
+#petals{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+.hero .wrap{z-index:2}
+
+/* blurred photo behind sections, like the salon's own About page */
+.veil{position:relative;overflow:hidden;isolation:isolate}
+.veil::before{content:"";position:absolute;inset:-60px;z-index:-2;background:var(--photo) center/cover no-repeat;filter:blur(28px) saturate(1.1);opacity:.5;transform:scale(1.15)}
+.veil::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--ink) 0%,rgba(20,14,19,.74) 24%,rgba(20,14,19,.8) 76%,var(--ink-2) 100%)}
+
+/* payments */
+.pay{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pcard{display:flex;flex-direction:column;gap:12px;border:1px solid var(--line);border-radius:22px;padding:26px 24px;background:rgba(20,14,19,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.pcard svg{width:34px;height:34px;fill:none;stroke:var(--peony);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.pcard h3{font-size:1.5rem}
+.pcard p{color:var(--paper-dim);font-size:15px;flex:1}
+.pcard .link{color:var(--peony)}
+@media (max-width:1020px){.pay{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.pay{grid-template-columns:1fr}.mark .by{display:none}}
+
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Private Beauty by Pilar, home"><b>Private</b> Beauty<span class="by">by Pilar</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#look">Look studio</a>
+      <a href="#find">Find your service</a>
+      <a href="#menu">Menu</a>
+      <a href="#pay">Payments</a>
+      <a href="#club">Clubs</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="top-r">
+      <a class="btn small" href="https://privatebeauty.glossgenius.com/services" target="_blank" rel="noopener">Book now</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow hero-in">Private Beauty by Pilar · Meyerland, Houston</p>
+        <h1 id="h1" class="hero-in d2">Soft color.<span class="l2"><em>Sharp</em> finish.</span></h1>
+        <p class="lede hero-in d3">Silk presses, blowouts, balayage and hair care with Pilar Rodriguez. Try a style on the studio page, pick your service, then book in a minute.</p>
+        <div class="cta-row hero-in d3">
+          <a class="btn" href="https://privatebeauty.glossgenius.com/services" target="_blank" rel="noopener">Book a visit</a>
+          <a class="btn ghost" href="#look">Try a look</a>
+        </div>
+        <div class="open-pill hero-in d3" id="openpill"><span class="dot" id="opendot"></span><span id="opentext">Checking hours…</span></div>
+      </div>
+      <div class="photo" id="photo" aria-hidden="true"><img id="photoImg" src="https://static.glossgenius.com/public/stockimage/0ee34f3c5dd04c2b150192222697c8ebb1ebdb3f/image/e9904adf2759c9edee71aa2e8ab754a6.png" alt="" decoding="async" fetchpriority="high"><div class="lantern" id="lantern"></div></div>
+    </div>
+    <canvas id="petals" aria-hidden="true"></canvas>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="track" id="mq"></div></div>
+
+  <section id="look" aria-labelledby="lookH">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Look studio</p>
+        <h2 id="lookH">See the style <em>before</em> you sit down.</h2>
+        <p class="lede">Pick a service, change the shade and skin tone, and add a gloss. These are illustrations to help you decide what to book. Pilar will fit the final result to your hair.</p>
+      </div>
+      <div class="studio">
+        <div class="styles" id="styleList" role="group" aria-label="Choose a style"></div>
+        <div>
+          <div class="stage" id="stage"><span class="tag" id="stageTag"></span></div>
+          <div class="ctl">
+            <div class="ctl-row"><label class="t">Shade</label><span id="hairSw" class="ctl-row" role="group" aria-label="Hair shade"></span></div>
+            <div class="ctl-row"><label class="t">Skin</label><span id="skinSw" class="ctl-row" role="group" aria-label="Skin tone"></span></div>
+            <div class="ctl-row"><button class="toggle" id="glossBtn" aria-pressed="false"><i></i>Add a gloss</button></div>
+          </div>
+        </div>
+        <article class="info" id="info" aria-live="polite"></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="find" class="quiz-sec" aria-labelledby="findH">
+    <div class="wrap quiz">
+      <div class="head" style="margin:0">
+        <p class="eyebrow">Find your service</p>
+        <h2 id="findH">Not sure what to <em>book?</em></h2>
+        <p class="lede">Three quick questions. You get one main service and what goes well with it. It is the same thing a consultation covers, so you can skip straight to booking.</p>
+      </div>
+      <div class="q-card" id="quiz"></div>
+    </div>
+  </section>
+
+  <section id="menu" aria-labelledby="menuH">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Menu</p>
+        <h2 id="menuH">Build your <em>visit.</em></h2>
+        <p class="lede">Tap the plus on anything you want. The total and time update as you go. Prices marked with a plus depend on your hair and are confirmed at the appointment.</p>
+      </div>
+      <div class="menu">
+        <div>
+          <div class="tabs" id="tabs" role="group" aria-label="Filter services"></div>
+          <ul class="rows" id="rows"></ul>
+        </div>
+        <aside class="visit" aria-live="polite">
+          <h3>Your visit</h3>
+          <ul id="vList"></ul>
+          <dl class="tot">
+            <div><dt>Estimated</dt><dd id="vPrice">$0</dd></div>
+            <div><dt>Time</dt><dd id="vTime">0 min</dd></div>
+          </dl>
+          <a class="btn" id="vBook" href="https://privatebeauty.glossgenius.com/services" target="_blank" rel="noopener">Continue to booking</a>
+          <small id="bnpl" hidden></small>
+          <small>Booking opens on the salon's online scheduler, where you pick these services and a time. Most services take a $25 deposit.</small>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="pay" class="veil" aria-labelledby="payH">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Payments</p>
+        <h2 id="payH">Pay it <em>your way.</em></h2>
+        <p class="lede">What to expect at booking, so nothing surprises you at the chair.</p>
+      </div>
+      <div class="pay">
+        <article class="pcard"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg><h3>$25 deposit</h3><p>Most services need a $25 deposit to hold your time. Consultations and the K18 and scalp detox add-ons do not.</p></article>
+        <article class="pcard"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10.2c0-1 1-1.7 2.5-1.7s2.5.7 2.5 1.7-1 1.5-2.5 1.8-2.5.8-2.5 1.8 1 1.7 2.5 1.7 2.5-.7 2.5-1.7"/></svg><h3>Buy now, pay later</h3><p>Available for bookings from $50 to $4,000. Get approved before your appointment.</p><a class="link" href="https://glossgenius.com/how-buynowpaylater-works" target="_blank" rel="noopener">How it works</a></article>
+        <article class="pcard"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg><h3>Monthly memberships</h3><p>Blowout Club from $115 a month. Benefits apply automatically at checkout in the salon.</p><a class="link" href="#club">See the clubs</a></article>
+        <article class="pcard"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><h3>Cancellations</h3><p>A 20% fee applies to no-shows and to cancellations within 24 hours of your appointment.</p></article>
+      </div>
+      <p class="note">Payments are accepted in the salon. Deposits, financing and memberships are handled on the salon's booking site.</p>
+    </div>
+  </section>
+
+  <section id="club" class="club-sec" aria-labelledby="clubH">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Clubs</p>
+        <h2 id="clubH">Two visits a month, <em>for less.</em></h2>
+        <p class="lede">Monthly memberships for regulars. Already a member? Book as usual and the benefits apply at checkout in the salon.</p>
+      </div>
+      <div class="club" id="clubGrid"></div>
+      <p class="note">Memberships are sold on the salon's booking site.</p>
+    </div>
+  </section>
+
+  <section id="words" aria-labelledby="wordsH">
+    <div class="wrap rev">
+      <div>
+        <p class="eyebrow">Kind words</p>
+        <h2 id="wordsH">Five stars, <em>twice.</em></h2>
+        <p class="stars" aria-label="Five out of five stars">★★★★★</p>
+        <p class="lede" style="margin-top:10px">2 reviews on the salon's booking site.</p>
+      </div>
+      <div class="quote">
+        <blockquote id="qText"></blockquote>
+        <cite id="qWho"></cite>
+        <div class="q-nav"><button id="qPrev" aria-label="Previous review">←</button><button id="qNext" aria-label="Next review">→</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="veil" aria-labelledby="visitH" style="border-top:1px solid var(--line)">
+    <div class="wrap where">
+      <div>
+        <p class="eyebrow">Visit</p>
+        <h2 id="visitH">Meyerland, <em>after hours too.</em></h2>
+        <p class="addr">110 Meyerland Plaza, Suite 21<br>Houston, TX 77096</p>
+        <div class="cta-row">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=110+Meyerland+Plaza+Suite+21+Houston+TX+77096" target="_blank" rel="noopener">Directions</a>
+          <a class="btn ghost" href="https://privatebeauty.glossgenius.com/contact" target="_blank" rel="noopener">Ask Pilar a question</a>
+        </div>
+        <div class="policy"><b>Cancellation policy</b>A 20% cancellation fee applies to no-shows and to cancellations within 24 hours of the appointment.</div>
+      </div>
+      <div>
+        <p class="eyebrow">Hours</p>
+        <div class="hours" id="hours"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="big">Private Beauty <span>by Pilar</span></div>
+      <p style="margin-top:14px">Hair salon in Meyerland, Houston. Hair by Pilar Rodriguez.</p>
+    </div>
+    <p>Design preview. Services, prices, hours and reviews come from the current Private Beauty site, and booking happens there.</p>
+  </div>
+</footer>
+
+<div class="dock" id="dock">
+  <div class="sum" id="dockSum">Pick a look,<br>then book.</div>
+  <a class="btn small" href="https://privatebeauty.glossgenius.com/services" target="_blank" rel="noopener">Book now</a>
+</div>
+
+<script>
+(function(){
+'use strict';
+var BOOK='https://privatebeauty.glossgenius.com/services';
+var $=function(s,r){return (r||document).querySelector(s)};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- data (copied from the current salon site) ---------- */
+var SERVICES=[
+ {id:'consult',cat:'care',name:'Consultation',price:0,plus:false,min:30,dep:false,desc:'Talk through your hair goals, needs and history to decide what to book.'},
+ {id:'smooth',cat:'style',name:'Smoothing Treatments',price:185,plus:true,min:150,dep:true,desc:'STS, Brazilian Blowout or Keratin Complex. Price and time vary with your hair. Add a consultation first if you are unsure.'},
+ {id:'allover',cat:'color',name:'All Over Color',price:85,plus:false,min:120,dep:true,desc:'Custom color from roots to ends. Add a styling service if you want your hair styled.'},
+ {id:'balayage',cat:'color',name:'Balayage',price:300,plus:true,min:360,dep:true,desc:'Low-maintenance dimensional color with a natural grow-out. Includes a wash, repairing mask and custom toner.'},
+ {id:'highlight',cat:'color',name:'Full Highlight',price:250,plus:true,min:240,dep:true,desc:'Full foil color from roots to ends. Includes a wash, custom toner and repairing mask.'},
+ {id:'gloss',cat:'color',name:'Color / Clear Gloss',price:70,plus:false,min:30,dep:true,desc:'Adds shine, seals the cuticle and tames frizz. Choose a custom toner if you like.'},
+ {id:'cut',cat:'style',name:'Haircut',price:75,plus:false,min:75,dep:true,desc:'A layered or one-length cut, with a wash and blow dry.'},
+ {id:'silk',cat:'style',name:'Silk Press',price:95,plus:false,min:120,dep:true,desc:'A blow dry and flat-iron finish for all textured hair types. Includes a steam with a deep conditioning mask, a mini scalp massage and a trim up to an inch.'},
+ {id:'blowout',cat:'style',name:'Blowout',price:65,plus:false,min:65,dep:true,desc:'Your choice of blowout, with a deep conditioning treatment.'},
+ {id:'care',cat:'care',name:'Hair Care Package',price:85,plus:false,min:70,dep:true,desc:'Hydration prep before a protective style, or maintenance between styles. A hydrating wash, steam with a hydrating mask and a blow dry. No press.'},
+ {id:'k18',cat:'care',name:'K18 Add-on',price:35,plus:false,min:10,dep:false,desc:'Add-on only. Helps reverse hair damage.'},
+ {id:'detox',cat:'care',name:'Scalp Detox Add-on',price:25,plus:false,min:15,dep:false,desc:'Add-on only. Removes build-up from the scalp.'}
+];
+var byId={};SERVICES.forEach(function(s){byId[s.id]=s});
+var CLUBS=[
+ {name:'Blowout Club',price:115,save:15,items:['2 blowouts per month','Deep conditioning included','10% off add-ons and color','Free detox in your birthday month']},
+ {name:'Silk Press Club',price:175,save:15,items:['2 silk presses per month','Steam, deep conditioning mask, mini scalp massage and trim included','10% off add-ons and color','Free scalp detox in your birthday month']},
+ {name:'Silk Press Plus',price:200,save:25,items:['2 silk presses per month','1 K18 treatment per month','15% off add-ons, 10% off color','Free clear gloss or scalp detox in your birthday month']}
+];
+var REVIEWS=[
+ {t:'I went in for a blowout and absolutely loved my experience! The service included a deep conditioning treatment that left my scalp feeling so refreshed! I have curly hair, and she did such a wonderful job taking care of it. I mentioned how much I love the volume that comes with a good blowout, and she made sure to deliver! My hair came out beautiful, full of volume, and exactly how I wanted it! 10/10 experience! I’ll definitely be back!',w:'Aubry Diaz'},
+ {t:'I’m so happy Pilar has opened her salon. Her service is wonderful and such a pleasant personality!',w:'Daphne'}
+];
+var HOURS=[['Sunday',[600,1080]],['Monday',[1110,1320]],['Tuesday',null],['Wednesday',[1110,1320]],['Thursday',[1110,1320]],['Friday',[1110,1350]],['Saturday',[540,1080]]];
+
+/* ---------- helpers ---------- */
+function fmtMin(m){var h=Math.floor(m/60),r=m%60;return h?(h+' hr'+(r?' '+r+' min':'')):(r+' min')}
+function clock(m){var h=Math.floor(m/60),r=m%60,ap=h>=12?'PM':'AM';h=h%12||12;return h+(r?':'+String(r).padStart(2,'0'):'')+' '+ap}
+function money(n,plus){return '$'+n+(plus?'+':'')}
+
+/* ---------- hero photo: light that follows the cursor, soft parallax ---------- */
+(function(){
+ var hero=$('.hero'),ph=$('#photo'),img=$('#photoImg');if(!hero||!ph||!img)return;
+ function ok(){img.classList.add('ready')}
+ if(img.complete&&img.naturalWidth)ok();else{img.addEventListener('load',ok);img.addEventListener('error',function(){ph.classList.add('nophoto')})}
+ var raf=0,tx=0,ty=0;
+ function move(e){
+  var b=ph.getBoundingClientRect();
+  var x=((e.clientX-b.left)/b.width)*100,y=((e.clientY-b.top)/b.height)*100;
+  ph.style.setProperty('--mx',x.toFixed(1)+'%');ph.style.setProperty('--my',y.toFixed(1)+'%');
+  hero.classList.add('lit');
+  if(!reduce){var dx=(e.clientX-(b.left+b.width/2))/b.width,dy=(e.clientY-(b.top+b.height/2))/b.height;tx=dx*-16;ty=dy*-16;if(!raf)raf=requestAnimationFrame(function(){raf=0;img.style.transform='translate3d('+tx.toFixed(1)+'px,'+ty.toFixed(1)+'px,0) scale(1.03)'})}
+ }
+ hero.addEventListener('pointermove',move);
+ hero.addEventListener('pointerdown',move);
+ hero.addEventListener('pointerleave',function(){hero.classList.remove('lit');img.style.transform=''});
+ if(!reduce)window.addEventListener('scroll',function(){var y=Math.min(window.scrollY,900);ph.style.transform='translateY('+(y*.1).toFixed(1)+'px)'},{passive:true});
+})();
+
+/* ---------- falling petals (depth of field, flip, repelled by the pointer) ---------- */
+(function(){
+ var cv=$('#petals'),hero=$('.hero');if(!cv||!cv.getContext)return;
+ var ctx=cv.getContext('2d'),W=0,H=0,dpr=Math.min(window.devicePixelRatio||1,2),P=[],px=-999,py=-999;
+ var tones=[['#fbe3ea','#e9a9bf'],['#f4c6d4','#d487a8'],['#efb4c9','#c4709a'],['#e6c9ef','#a981bd'],['#f8d6df','#dc97b3']];
+ function size(){var b=hero.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+ function mk(init,x,y){
+  var z=Math.random();
+  return {x:x!=null?x:Math.random()*W,y:y!=null?y:(init?Math.random()*H:-30),z:z,s:6+z*z*20,v:.18+z*.55,sw:Math.random()*6.28,swv:.008+Math.random()*.014,r:Math.random()*6.28,rv:(Math.random()-.5)*.03,f:Math.random()*6.28,fv:.02+Math.random()*.04,t:tones[Math.floor(Math.random()*tones.length)],o:.45+z*.4,vx:0,vy:0,b:z>.8?2.2:(z<.25?1.4:0)};
+ }
+ function petal(p){
+  var s=p.s;
+  ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.r);ctx.scale(Math.max(.18,Math.abs(Math.cos(p.f))),1);
+  ctx.globalAlpha=p.o;if(p.b&&ctx.filter!==undefined)ctx.filter='blur('+p.b+'px)';
+  var g=ctx.createLinearGradient(0,-s,0,s);g.addColorStop(0,p.t[0]);g.addColorStop(1,p.t[1]);
+  ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(0,s);
+  ctx.bezierCurveTo(-s*.95,s*.55,-s*.9,-s*.7,-s*.2,-s*.96);
+  ctx.quadraticCurveTo(0,-s*.8,s*.2,-s*.96);
+  ctx.bezierCurveTo(s*.9,-s*.7,s*.95,s*.55,0,s);ctx.fill();
+  ctx.globalAlpha=p.o*.35;ctx.strokeStyle='rgba(120,40,80,.6)';ctx.lineWidth=.6;ctx.beginPath();ctx.moveTo(0,s*.8);ctx.lineTo(0,-s*.55);ctx.stroke();
+  ctx.restore();
+ }
+ function draw(){ctx.clearRect(0,0,W,H);P.forEach(petal)}
+ function step(){
+  P.forEach(function(p,i){
+   var dx=p.x-px,dy=p.y-py,d2=dx*dx+dy*dy;
+   if(d2<14400){var d=Math.sqrt(d2)||1,f=(120-d)/120*1.6;p.vx+=dx/d*f;p.vy+=dy/d*f}
+   p.vx*=.94;p.vy*=.94;p.sw+=p.swv*3;
+   p.x+=Math.sin(p.sw)*.45+p.vx+.12;p.y+=p.v+p.vy;p.r+=p.rv;p.f+=p.fv;
+   if(p.y>H+40||p.x>W+60||p.x<-60)P[i]=mk(false);
+  });
+  draw();requestAnimationFrame(step);
+ }
+ size();for(var i=0;i<30;i++)P.push(mk(true));draw();
+ window.addEventListener('resize',function(){size();draw()});
+ hero.addEventListener('pointermove',function(e){var b=hero.getBoundingClientRect();px=e.clientX-b.left;py=e.clientY-b.top});
+ hero.addEventListener('pointerleave',function(){px=py=-999});
+ hero.addEventListener('click',function(e){
+  if(e.target.closest('a,button'))return;
+  var b=hero.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;
+  for(var k=0;k<14;k++){var p=mk(false,x+(Math.random()-.5)*30,y+(Math.random()-.5)*30);p.vx=(Math.random()-.5)*5;p.vy=-Math.random()*4;p.o=.6+Math.random()*.3;P.push(p)}
+  while(P.length>70)P.shift();
+ });
+ if(!reduce)requestAnimationFrame(step);
+})();
+
+/* ---------- marquee ---------- */
+(function(){
+ var w=['Silk press','Blowout','Balayage','Full highlight','Color gloss','Haircut','Hair care','K18','Scalp detox','Smoothing'];
+ var s=w.map(function(x){return '<span>'+x+'</span>'}).join('');
+ $('#mq').innerHTML=s+s;
+})();
+
+/* ---------- open now + hours ---------- */
+(function(){
+ function now(){
+  var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'long',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),o={};
+  p.forEach(function(x){o[x.type]=x.value});
+  var di=HOURS.findIndex(function(h){return h[0]===o.weekday});
+  return {d:di,m:(parseInt(o.hour,10)%24)*60+parseInt(o.minute,10)};
+ }
+ var t=now(),cur=HOURS[t.d][1];
+ var txt,on=false;
+ if(cur&&t.m>=cur[0]&&t.m<cur[1]){on=true;txt='Open now · until '+clock(cur[1])}
+ else{
+  for(var i=0;i<8;i++){
+   var di=(t.d+i)%7,h=HOURS[di][1];
+   if(!h)continue;
+   if(i===0&&t.m>=h[0])continue;
+   txt='Closed · opens '+(i===0?'today':i===1?'tomorrow':HOURS[di][0].slice(0,3))+' '+clock(h[0]);break;
+  }
+ }
+ $('#opentext').textContent=txt;$('#opendot').className='dot'+(on?' on':'');
+ $('#hours').innerHTML=HOURS.slice(1).concat([HOURS[0]]).map(function(h){
+  var i=HOURS.indexOf(h),today=i===t.d;
+  return '<div class="'+(today?'today':'')+'"><span>'+h[0]+(today?' · today':'')+'</span><span class="'+(h[1]?'':'closed')+'">'+(h[1]?clock(h[1][0])+' – '+clock(h[1][1]):'Closed')+'</span></div>';
+ }).join('');
+})();
+
+/* ---------- visit state (shared by studio, quiz, menu) ---------- */
+var visit={};
+function toggleVisit(id,force){
+ if(force===true)visit[id]=1;else if(force===false)delete visit[id];else{if(visit[id])delete visit[id];else visit[id]=1}
+ renderVisit();
+}
+function renderVisit(){
+ var ids=Object.keys(visit),price=0,plus=false,min=0;
+ ids.forEach(function(id){var s=byId[id];price+=s.price;min+=s.min;if(s.plus)plus=true});
+ $('#vList').innerHTML=ids.length?ids.map(function(id){var s=byId[id];return '<li><span>'+esc(s.name)+'</span><span>'+money(s.price,s.plus)+'</span></li>'}).join(''):'<li class="empty">Nothing yet. Tap + on a service.</li>';
+ $('#vPrice').textContent=money(price,plus);
+ $('#vTime').textContent=fmtMin(min);
+ var bn=$('#bnpl');if(bn){var tot=price;if(ids.length&&tot>=50&&tot<=4000){bn.hidden=false;bn.textContent='Buy now, pay later may be available for bookings from $50 to $4,000.'}else bn.hidden=true}
+ $('#dockSum').innerHTML=ids.length?(ids.length+' service'+(ids.length>1?'s':'')+'<br>'+money(price,plus)+' · '+fmtMin(min)):'Pick a look,<br>then book.';
+ Array.prototype.forEach.call(document.querySelectorAll('.row'),function(r){
+  var on=!!visit[r.dataset.id];r.classList.toggle('sel',on);r.querySelector('.add').setAttribute('aria-pressed',on);
+ });
+}
+function goMenu(){var m=$('#menu');if(m)m.scrollIntoView({behavior:reduce?'auto':'smooth'})}
+
+/* ---------- menu builder ---------- */
+(function(){
+ var cats=[['all','All'],['color','Color'],['style','Style'],['care','Care & add-ons']],cur='all';
+ function tabs(){
+  $('#tabs').innerHTML=cats.map(function(c){return '<button class="tab" data-c="'+c[0]+'" aria-pressed="'+(c[0]===cur)+'">'+c[1]+'</button>'}).join('');
+ }
+ function rows(){
+  $('#rows').innerHTML=SERVICES.filter(function(s){return cur==='all'||s.cat===cur}).map(function(s){
+   return '<li class="row" data-id="'+s.id+'"><h4>'+esc(s.name)+'</h4><p>'+esc(s.desc)+'</p><span class="meta">'+fmtMin(s.min)+(s.dep?' · $25 deposit':'')+'</span><div class="right"><span class="pr">'+(s.price?money(s.price,s.plus):'Free')+'</span><button class="add" aria-label="Add '+esc(s.name)+' to my visit" aria-pressed="false">+</button></div></li>';
+  }).join('');
+  renderVisit();
+ }
+ $('#tabs').addEventListener('click',function(e){var b=e.target.closest('.tab');if(!b)return;cur=b.dataset.c;tabs();rows()});
+ $('#rows').addEventListener('click',function(e){var b=e.target.closest('.add');if(!b)return;toggleVisit(b.closest('.row').dataset.id)});
+ tabs();rows();
+})();
+
+/* ---------- memberships ---------- */
+$('#clubGrid').innerHTML=CLUBS.map(function(c){
+ return '<article class="card"><span class="save">Save $'+c.save+'</span><h3>'+esc(c.name)+'</h3><div class="pm">$'+c.price+'<small> / month</small></div><ul>'+c.items.map(function(i){return '<li>'+esc(i)+'</li>'}).join('')+'</ul><a class="btn ghost small" href="https://privatebeauty.glossgenius.com/shop/memberships" target="_blank" rel="noopener">See membership</a></article>';
+}).join('');
+
+/* ---------- reviews ---------- */
+(function(){
+ var i=0;
+ function show(){$('#qText').textContent='“'+REVIEWS[i].t+'”';$('#qWho').textContent=REVIEWS[i].w}
+ $('#qNext').addEventListener('click',function(){i=(i+1)%REVIEWS.length;show()});
+ $('#qPrev').addEventListener('click',function(){i=(i+REVIEWS.length-1)%REVIEWS.length;show()});
+ show();
+})();
+
+/* ---------- illustrated portrait ---------- */
+var uid=0;
+function mir(s){return '<g transform="translate(320 0) scale(-1 1)">'+s+'</g>'}
+function curlsBack(){
+ var c='<ellipse cx="160" cy="210" rx="70" ry="130"/>';
+ for(var i=0;i<12;i++){var a=Math.PI*(1.04+i*0.083);c+='<circle cx="'+(160+Math.cos(a)*80).toFixed(1)+'" cy="'+(140+Math.sin(a)*72).toFixed(1)+'" r="25"/>'}
+ for(var k=0;k<6;k++){var y=168+k*34,o=k%2?7:0,r=24+(k%2)*3;c+='<circle cx="'+(88+o)+'" cy="'+y+'" r="'+r+'"/><circle cx="'+(232-o)+'" cy="'+y+'" r="'+r+'"/>'}
+ return c;
+}
+function curlsFront(){var c='';[-40,-20,0,20,40].forEach(function(dx){c+='<circle cx="'+(160+dx)+'" cy="'+(92+Math.abs(dx)*.28).toFixed(1)+'" r="17"/>'});return c}
+var LOOK={
+ silk:{back:'M160 66C100 66 92 130 92 190C92 260 80 310 84 352L236 352C240 310 228 260 228 190C228 130 220 66 160 66Z',front:'M160 72C124 76 106 112 104 160C102 215 96 280 90 350L116 350C114 290 114 240 118 200C118 150 130 112 160 72Z',sheen:'M120 118C112 190 108 250 104 330'},
+ blowout:{back:'M160 52C82 52 58 130 66 200C72 250 56 300 78 340C100 372 140 350 160 356C180 350 220 372 242 340C264 300 248 250 254 200C262 130 238 52 160 52Z',front:'M160 64C112 66 88 116 90 170C92 220 76 280 94 322C110 346 128 330 130 300C126 250 114 220 114 190C114 150 132 108 160 64Z',sheen:'M112 100C100 160 100 220 98 290'},
+ balayage:{back:'M160 64C100 64 90 130 90 190C90 230 70 250 82 290C94 330 74 350 90 372L230 372C246 350 226 330 238 290C250 250 230 230 230 190C230 130 220 64 160 64Z',front:'M160 72C122 76 104 116 102 164C100 214 84 250 96 292C106 326 90 346 108 366C122 348 124 320 122 290C120 250 112 224 114 190C114 142 134 104 160 72Z',sheen:'M118 112C108 180 104 240 100 300'},
+ highlights:{back:'M160 68C102 68 94 130 94 190C94 240 88 280 92 306L228 306C232 280 226 240 226 190C226 130 218 68 160 68Z',front:'M160 74C124 78 106 114 104 160C102 210 98 262 96 304L122 304C122 262 116 232 116 196C116 150 134 106 160 74Z',sheen:'M120 120C112 190 108 240 104 290'},
+ bob:{back:'M160 66C100 66 92 130 94 190C95 226 92 244 98 262L222 262C228 244 225 226 226 190C228 130 220 66 160 66Z',front:'M160 72C120 78 102 116 100 166C99 206 97 232 100 254L128 244C124 214 116 196 116 180C116 140 134 104 160 72Z',sheen:'M118 120C110 170 108 210 108 240'}
+};
+function portrait(o){
+ var n=++uid,s=o.style,g='';
+ var defs='<defs>';
+ if(s==='balayage')defs+='<linearGradient id="hg'+n+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+o.h1+'"/><stop offset=".36" stop-color="'+o.h1+'"/><stop offset="1" stop-color="'+o.h2+'"/></linearGradient>';
+ else if(s==='curls')defs+='<radialGradient id="hg'+n+'" gradientUnits="userSpaceOnUse" cx="120" cy="100" r="250"><stop offset="0" stop-color="'+o.h2+'"/><stop offset=".5" stop-color="'+o.h1+'"/><stop offset="1" stop-color="'+o.h1+'"/></radialGradient>';
+ else defs+='<linearGradient id="hg'+n+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+o.h1+'"/><stop offset="1" stop-color="'+o.h1+'"/></linearGradient>';
+ var L=LOOK[s];
+ if(L)defs+='<clipPath id="cp'+n+'"><path d="'+L.front+'"/><path d="'+L.back+'"/></clipPath>';
+ if(L)defs+='<clipPath id="cg'+n+'"><path d="'+L.front+'"/><path transform="translate(320 0) scale(-1 1)" d="'+L.front+'"/></clipPath>';
+ defs+='<filter id="bl'+n+'"><feGaussianBlur stdDeviation="2.2"/></filter></defs>';
+ var hf='fill="url(#hg'+n+')"';
+ var back=s==='curls'?'<g '+hf+' stroke="rgba(0,0,0,.14)" stroke-width="1.2">'+curlsBack()+'</g>':'<path d="'+L.back+'" '+hf+'/>';
+ var body='<path d="M40 420C50 320 110 270 143 262L177 262C210 270 270 320 280 420Z" fill="#2b1a27"/>'
+  +'<path d="M143 262Q160 300 177 262" fill="none" stroke="rgba(234,166,187,.5)" stroke-width="1.5"/>'
+  +'<path d="M142 196L142 262Q160 292 178 262L178 196Z" fill="'+o.sh+'"/>'
+  +'<path d="M146 262Q160 296 174 262Q160 276 146 262Z" fill="'+o.skin+'"/>';
+ var face='<ellipse cx="160" cy="150" rx="50" ry="64" fill="'+o.skin+'"/>'
+  +'<ellipse cx="160" cy="214" rx="26" ry="6" fill="'+o.sh+'" opacity=".55"/>'
+  +'<circle cx="134" cy="172" r="12" fill="#e0788f" opacity=".22"/><circle cx="186" cy="172" r="12" fill="#e0788f" opacity=".22"/>'
+  +'<path d="M139 150Q147 155 155 150M165 150Q173 155 181 150" fill="none" stroke="#2b1b21" stroke-width="2.2" stroke-linecap="round"/>'
+  +'<path d="M158 160Q154 171 160 173" fill="none" stroke="'+o.sh+'" stroke-width="2" stroke-linecap="round"/>'
+  +'<path d="M148 188Q154 183 160 186Q166 183 172 188Q160 201 148 188Z" fill="#a8305a"/>';
+ var front='';
+ if(s==='curls')front='<g '+hf+' stroke="rgba(0,0,0,.14)" stroke-width="1.2">'+curlsFront()+'</g>';
+ else{
+  front='<path d="'+L.front+'" '+hf+'/>'+mir('<path d="'+L.front+'" '+hf+'/>');
+  front+='<path d="'+L.sheen+'" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="5" stroke-linecap="round"/>'+mir('<path d="'+L.sheen+'" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="5" stroke-linecap="round"/>');
+  if(s==='highlights'){
+   var st=['M132 92C122 160 116 220 110 300','M120 110C110 170 106 230 100 300','M142 100C138 150 132 200 128 260'];
+   var sk=st.map(function(d,i){return '<path d="'+d+'" fill="none" stroke="'+o.h2+'" stroke-width="'+(4-i*.8).toFixed(1)+'" stroke-opacity=".92" stroke-linecap="round"/>'}).join('');
+   front+='<g clip-path="url(#cp'+n+')">'+sk+mir(sk)+'</g>';
+  }
+ }
+ var gloss='';
+ if(o.gloss){
+  if(s==='curls'){gloss='<g fill="#fff">'+[[118,92,3],[196,84,2.4],[92,170,2.6],[230,210,3],[110,262,2.2],[212,140,2]].map(function(c){return '<circle cx="'+c[0]+'" cy="'+c[1]+'" r="'+c[2]+'" fill-opacity=".85"/>'}).join('')+'</g>'}
+  else{var arc='<path d="M116 112C122 92 138 80 156 77" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="7" stroke-linecap="round"/><path d="M128 124C134 108 144 98 154 94" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>';
+   gloss='<g clip-path="url(#cg'+n+')"><g filter="url(#bl'+n+')">'+arc+mir(arc)+'</g></g>'}
+ }
+ return '<svg viewBox="0 0 320 420" role="img" aria-label="Illustration of the '+esc(o.label)+' look" xmlns="http://www.w3.org/2000/svg">'+defs+back+body+face+front+gloss+'</svg>';
+}
+
+/* ---------- look studio ---------- */
+(function(){
+ var STYLES=[
+  {id:'silk',style:'silk',name:'Silk Press',svc:'silk',blurb:'Glass-smooth and swingy. A blow dry and flat-iron finish with a steam, a deep conditioning mask, a mini scalp massage and a trim up to an inch.',suits:'All textured hair types'},
+  {id:'blowout',style:'blowout',name:'Blowout',svc:'blowout',blurb:'Bounce, volume and movement, with a deep conditioning treatment first.',suits:'Curly, wavy or straight hair that wants fullness'},
+  {id:'balayage',style:'balayage',name:'Balayage',svc:'balayage',blurb:'Dimensional color with a natural grow-out. Includes a wash, repairing mask and a custom toner.',suits:'Color with low upkeep'},
+  {id:'highlights',style:'highlights',name:'Full Highlight',svc:'highlight',blurb:'Foil color from roots to ends with a custom toner and a repairing mask. Brighter and more lifted.',suits:'Lighter, brighter color'},
+  {id:'bob',style:'bob',name:'Haircut',svc:'cut',blurb:'A layered or one-length cut, finished with a wash and blow dry. Shown here as a bob.',suits:'A fresh shape or a trim'},
+  {id:'curls',style:'curls',name:'Curls & coils care',svc:'care',blurb:'A hydrating wash, steam with a hydrating mask and a blow dry. No press. Book it before a protective style or between styles.',suits:'Curls, coils and protective styles'}
+ ];
+ var SHADES=[['Espresso','#2a1a17','#6a4636'],['Chestnut','#4a2a1c','#9a6644'],['Honey','#7a4a22','#dfae66'],['Caramel','#8a5530','#e6bf86'],['Copper','#8c3a1e','#e0834a'],['Blonde','#b8914f','#f2dca6'],['Rosé','#8a3a55','#eeaabd'],['Plum','#2f1740','#8656a4']];
+ var SKINS=[['Fair','#f3d1b5','#e2b595'],['Tan','#cf9368','#b97b52'],['Deep','#8f5d3f','#744a31']];
+ var st=STYLES[0],sh=SHADES[1],sk=SKINS[1],gloss=false;
+ function list(){
+  $('#styleList').innerHTML=STYLES.map(function(s){var v=byId[s.svc];return '<button class="chip" data-id="'+s.id+'" aria-pressed="'+(s===st)+'">'+esc(s.name)+'<small>'+money(v.price,v.plus)+'</small></button>'}).join('');
+ }
+ function swatches(){
+  $('#hairSw').innerHTML=SHADES.map(function(c,i){return '<button class="sw" data-i="'+i+'" title="'+c[0]+'" aria-label="'+c[0]+'" aria-pressed="'+(c===sh)+'" style="background:linear-gradient(135deg,'+c[1]+' 40%,'+c[2]+')"></button>'}).join('');
+  $('#skinSw').innerHTML=SKINS.map(function(c,i){return '<button class="sw" data-i="'+i+'" title="'+c[0]+'" aria-label="'+c[0]+'" aria-pressed="'+(c===sk)+'" style="background:'+c[1]+'"></button>'}).join('');
+ }
+ function stage(){
+  var tag=$('#stageTag');
+  $('#stage').innerHTML=portrait({style:st.style,h1:sh[1],h2:sh[2],skin:sk[1],sh:sk[2],gloss:gloss,label:st.name+' in '+sh[0]})+'<span class="tag">'+esc(st.name)+' · '+esc(sh[0])+'</span>';
+ }
+ function info(){
+  var v=byId[st.svc],g=byId.gloss;
+  $('#info').innerHTML='<p class="eyebrow">Selected look</p><h3>'+esc(st.name)+'</h3><p>'+esc(st.blurb)+'</p>'
+  +'<dl class="facts"><div><dt>Service</dt><dd>'+money(v.price,v.plus)+' · '+fmtMin(v.min)+'</dd></div><div><dt>Best for</dt><dd>'+esc(st.suits)+'</dd></div>'
+  +(gloss?'<div><dt>Gloss</dt><dd>+ '+money(g.price,false)+' · '+fmtMin(g.min)+'</dd></div>':'')+'</dl>'
+  +'<div class="cta-row"><button class="btn" id="addLook">Add to my visit</button><a class="btn ghost" href="'+BOOK+'" target="_blank" rel="noopener">Book now</a></div>';
+  $('#addLook').addEventListener('click',function(){toggleVisit(st.svc,true);if(gloss)toggleVisit('gloss',true);goMenu()});
+ }
+ function all(){list();swatches();stage();info()}
+ $('#styleList').addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;st=STYLES.filter(function(s){return s.id===b.dataset.id})[0];all()});
+ $('#hairSw').addEventListener('click',function(e){var b=e.target.closest('.sw');if(!b)return;sh=SHADES[+b.dataset.i];swatches();stage()});
+ $('#skinSw').addEventListener('click',function(e){var b=e.target.closest('.sw');if(!b)return;sk=SKINS[+b.dataset.i];swatches();stage()});
+ $('#glossBtn').addEventListener('click',function(){gloss=!gloss;this.setAttribute('aria-pressed',gloss);stage();info()});
+ all();
+})();
+
+/* ---------- quiz ---------- */
+(function(){
+ var Q=[
+  {k:'tex',q:'What is your hair like?',o:[['Straight','Fine to medium'],['Wavy','Some bend'],['Curly','Defined curls'],['Coily','Tight curls or coils']]},
+  {k:'goal',q:'What do you want most?',o:[['Smooth and sleek','Shine, no frizz'],['Volume and bounce','Movement and body'],['A color change','New shade or brighter'],['Repair and hydration','Healthier hair and scalp']]},
+  {k:'time',q:'How much time do you have?',o:[['Under 90 minutes','A quick visit'],['Up to 2 hours','A normal appointment'],['The whole afternoon','Happy to take my time']]}
+ ];
+ var step=0,ans={};
+ function result(){
+  var g=ans.goal,t=ans.time,x=ans.tex,main,also,why;
+  if(g===0){if(t===2&&x<2){main='smooth';also='silk';why='You have time for a smoothing treatment, which lasts longer than a press. A silk press gives the same sleek finish for one wash.'}else{main='silk';also='k18';why='A silk press gives you a glassy finish on every texture, with a steam, a conditioning mask and a trim included.'}}
+  else if(g===1){main='blowout';also=x>=2?'care':'cut';why=x>=2?'A blowout comes with a deep conditioning treatment, and it keeps curls full and soft instead of flat.':'A blowout gives you body and movement that lasts a few days, with conditioning built in.'}
+  else if(g===2){if(t===0){main='gloss';also='allover';why='A gloss is the fastest way to change how your color looks. It adds shine and can use a custom toner.'}else if(t===1){main='allover';also='gloss';why='All over color fits in two hours. Add a gloss to seal it in.'}else{main='balayage';also='gloss';why='Balayage takes the afternoon but grows out softly, so you come back less often.'}}
+  else{main='care';also='k18';why='A hydrating wash, steam and mask resets dry hair. Add K18 if it feels damaged.'}
+  return {main:byId[main],also:byId[also],why:why};
+ }
+ function render(){
+  var el=$('#quiz'),prog='<div class="q-prog">'+[0,1,2].map(function(i){return '<i class="'+(i<=step?'on':'')+'"></i>'}).join('')+'</div>';
+  if(step<3){
+   var q=Q[step];
+   el.innerHTML=prog+'<h3>'+q.q+'</h3><div class="opts">'+q.o.map(function(o,i){return '<button class="opt" data-i="'+i+'">'+o[0]+'<small>'+o[1]+'</small></button>'}).join('')+'</div>'+(step?'<button class="link" id="qBack">Back</button>':'');
+   if(step)$('#qBack').addEventListener('click',function(){step--;render()});
+  }else{
+   var r=result();
+   el.innerHTML='<div class="q-prog"><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="result"><p class="eyebrow">Your match</p><h3 style="margin-top:12px">'+esc(r.main.name)+'</h3><div class="price">'+money(r.main.price,r.main.plus)+' · '+fmtMin(r.main.min)+'</div><p style="color:var(--paper-dim)">'+esc(r.why)+'</p><p class="also">Pairs well with <b style="font-weight:500;color:var(--paper)">'+esc(r.also.name)+'</b> ('+money(r.also.price,r.also.plus)+').</p></div><div class="cta-row"><button class="btn" id="qAdd">Add to my visit</button><a class="btn ghost" href="'+BOOK+'" target="_blank" rel="noopener">Book now</a></div><button class="link" id="qAgain">Start over</button>';
+   $('#qAdd').addEventListener('click',function(){toggleVisit(r.main.id,true);goMenu()});
+   $('#qAgain').addEventListener('click',function(){step=0;ans={};render()});
+  }
+ }
+ $('#quiz').addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b)return;ans[Q[step].k]=+b.dataset.i;step++;render()});
+ render();
+})();
+
+/* ---------- nav ---------- */
+(function(){
+ var b=$('#burger'),n=$('#nav');
+ b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+ n.addEventListener('click',function(e){if(e.target.closest('a')){n.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+})();
+renderVisit();
+})();
+
+</script>
+</body>
+</html>
